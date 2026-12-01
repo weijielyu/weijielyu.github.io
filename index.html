@@ -60,6 +60,7 @@
                 </font></strong>
               </p> -->
               <heading>News</heading>
+              <p><strong>[Dec. 2026]</strong> Check out <a href="https://kytttt.github.io/AnchorMan/">AnchorMan</a>, camera control for human-centric videos!</p>
               <p><strong>[Nov. 2026]</strong> Check out <a href="https://www.wlyu.me/AnyCam/">AnyCam</a>, camera-controlled video generation using any object in the scene as the anchor!</p>
               <p><strong>[Nov. 2026]</strong> Check out <a href="https://gynjn.github.io/rethinking-asymmetry/">Rethinking Asymmetry</a>, self-supervised pose and depth from unposed images!</p>
               <p><strong>[Oct. 2026]</strong> Check out <a href="https://zhuoyuanjiang.github.io/audiolift-page/">AudioLift</a>, audio-driven full-head Gaussian avatars from a single portrait!</p>
@@ -241,6 +242,41 @@
             </td>
           </tr>
           <!-- AnyCam -->
+          <!-- AnchorMan -->
+          <tr data-tags="video human 3d" onmouseout="anchorman_stop()" onmouseover="anchorman_start()" bgcolor="#ffffd0">
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <div class="one">
+                <div class="two" id='anchorman_video'><video width=100% height=100% muted autoplay loop>
+                <source src="media/papers/anchorman.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+                </video></div>
+                <img id='anchorman_image' src='media/papers/anchorman.png' width="200">
+              </div>
+              <script type="text/javascript">
+                function anchorman_start() {
+                  document.getElementById('anchorman_video').style.opacity = "1";
+                }
+                function anchorman_stop() {
+                  document.getElementById('anchorman_video').style.opacity = "0";
+                }
+                anchorman_stop()
+              </script>
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+              <a href="https://kytttt.github.io/AnchorMan/">
+                <papertitle>Anchor the Man, Move the Camera</papertitle>
+              </a>
+              <br>Yuntian Ke, <strong>Weijie Lyu</strong>, Shuo Chen, Zhixin Shu, Ming-Hsuan Yang
+              <br>
+              <em>Preprint</em>
+              <br>
+              <a href="https://kytttt.github.io/AnchorMan/">Project Page</a> /
+              <a href="https://arxiv.org/abs/2611.41760">arXiv</a> /
+              <a href="https://www.youtube.com/watch?v=Eun-5j4_bW8">Video</a> /
+              <a href="https://github.com/kytttt/AnchorMan">GitHub</a>
+            </td>
+          </tr>
+          <!-- AnchorMan -->
           <!-- VGC -->
           <tr data-tags="video 3d" onmouseout="vgc_stop()" onmouseover="vgc_start()" bgcolor="#ffffd0">
             <td style="padding:20px;width:25%;vertical-align:middle">
