@@ -60,6 +60,7 @@
                 </font></strong>
               </p> -->
               <heading>News</heading>
+              <p><strong>[Dec. 2026]</strong> <a href="https://gynjn.github.io/rethinking-asymmetry/">Rethinking Asymmetry</a> and <a href="https://zhuoyuanjiang.github.io/audiolift-page/">AudioLift</a> are accepted by ICLR 2027.</p>
               <p><strong>[Dec. 2026]</strong> Check out <a href="https://kytttt.github.io/AnchorMan/">AnchorMan</a>, camera control for human-centric videos!</p>
               <p><strong>[Nov. 2026]</strong> Check out <a href="https://www.wlyu.me/AnyCam/">AnyCam</a>, camera-controlled video generation using any object in the scene as the anchor!</p>
               <p><strong>[Nov. 2026]</strong> Check out <a href="https://gynjn.github.io/rethinking-asymmetry/">Rethinking Asymmetry</a>, self-supervised pose and depth from unposed images!</p>
@@ -72,11 +73,11 @@
               <p>
                 <strong>[Feb. 2026]</strong> <a href="https://www.wlyu.me/FaceCam/">FaceCam</a> is accepted by CVPR 2026. See you in Denver!
               </p>
-              <p><strong>[Feb. 2026]</strong> Started my research internship at ByteDance.</p>
+              <!-- <p><strong>[Feb. 2026]</strong> Started my research internship at ByteDance.</p> -->
               <!-- <p><strong>[Dec. 2025]</strong> Check out <a href="https://edit3r.github.io/edit3r/">Edit3r</a>, our method for instant 3D scene reconstruction and editing.</p> -->
-              <p><strong>[Nov. 2025]</strong> Successfully passed my qualifying exam and am now a Ph.D. candidate!</p>
-              <p><strong>[Sept. 2025]</strong> Two papers, <a href="https://dhmbb2.github.io/InstaInpaint_page">InstaInpaint</a> and <a href="https://arxiv.org/abs/2506.19291">HoliGS</a>, are accepted by NeurIPS 2025.</p>
-              <p><strong>[Jun. 2025]</strong> <a href="https://www.wlyu.me/FaceLift/">FaceLift</a> is accepted by ICCV 2025.</p>
+              <!-- <p><strong>[Nov. 2025]</strong> Successfully passed my qualifying exam and am now a Ph.D. candidate!</p> -->
+              <!-- <p><strong>[Sept. 2025]</strong> Two papers, <a href="https://dhmbb2.github.io/InstaInpaint_page">InstaInpaint</a> and <a href="https://arxiv.org/abs/2506.19291">HoliGS</a>, are accepted by NeurIPS 2025.</p> -->
+              <!-- <p><strong>[Jun. 2025]</strong> <a href="https://www.wlyu.me/FaceLift/">FaceLift</a> is accepted by ICCV 2025.</p> -->
               <!-- <p>
                 <strong>[May 2025]</strong> Return to Adobe Research as a research intern.
               </p> -->
@@ -277,6 +278,60 @@
             </td>
           </tr>
           <!-- AnchorMan -->
+          <!-- Rethinking Asymmetry -->
+          <tr data-tags="3d">
+            <td style="padding:20px;width:25%;vertical-align:middle"><img src='media/papers/asymmetry.png' width="200"></td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+              <a href="https://gynjn.github.io/rethinking-asymmetry/">
+                <papertitle>Rethinking Asymmetry in Self-Supervised 3D Geometry Learning</papertitle>
+              </a>
+              <br>Gyeongjin Kang, Freeman Cheng, Botao Ye, <strong>Weijie Lyu</strong>, Ming-Hsuan Yang, Eunbyung Park
+              <br>
+              <em>ICLR 2027</em>
+              <br>
+              <a href="https://gynjn.github.io/rethinking-asymmetry/">Project Page</a> /
+              <a href="https://arxiv.org/abs/2610.42092">arXiv</a> /
+              <a href="https://github.com/Gynjn/rethinking-asymmetry">GitHub</a>
+              <a href="https://github.com/Gynjn/rethinking-asymmetry">
+                <img src="https://img.shields.io/github/stars/Gynjn/rethinking-asymmetry" alt="GitHub Stars" />
+              </a>
+            </td>
+          </tr>
+          <!-- Rethinking Asymmetry -->
+          <!-- AudioLift -->
+          <tr data-tags="human video 3d" onmouseout="audiolift_stop()" onmouseover="audiolift_start()">
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <div class="one">
+                <div class="two" id='audiolift_video'><video width=100% height=100% muted autoplay loop>
+                <source src="media/papers/audiolift.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+                </video></div>
+                <img id='audiolift_image' src='media/papers/audiolift.png' width="200">
+              </div>
+              <script type="text/javascript">
+                function audiolift_start() {
+                  document.getElementById('audiolift_video').style.opacity = "1";
+                }
+                function audiolift_stop() {
+                  document.getElementById('audiolift_video').style.opacity = "0";
+                }
+                audiolift_stop()
+              </script>
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+              <a href="https://zhuoyuanjiang.github.io/audiolift-page/">
+                <papertitle>AudioLift: Audio-Driven Single Image to Full-Head Gaussian Avatar via Multi-view Video Generation</papertitle>
+              </a>
+              <br>Zhuoyuan Jiang, <strong>Weijie Lyu</strong>, Xiaoyuan Wang, Tiancheng Shen, Ming-Hsuan Yang
+              <br>
+              <em>ICLR 2027</em>
+              <br>
+              <a href="https://zhuoyuanjiang.github.io/audiolift-page/">Project Page</a> /
+              <a href="https://arxiv.org/abs/2610.31747">arXiv</a> /
+              <a href="https://github.com/ZhuoyuanJiang/AudioLift">GitHub</a>
+            </td>
+          </tr>
+          <!-- AudioLift -->
           <!-- VGC -->
           <tr data-tags="video 3d" onmouseout="vgc_stop()" onmouseover="vgc_start()" bgcolor="#ffffd0">
             <td style="padding:20px;width:25%;vertical-align:middle">
@@ -311,57 +366,6 @@
             </td>
           </tr>
           <!-- VGC -->
-          <!-- Rethinking Asymmetry -->
-          <tr data-tags="3d">
-            <td style="padding:20px;width:25%;vertical-align:middle"><img src='media/papers/asymmetry.png' width="200"></td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
-              <a href="https://gynjn.github.io/rethinking-asymmetry/">
-                <papertitle>Rethinking Asymmetry in Self-Supervised 3D Geometry Learning</papertitle>
-              </a>
-              <br>Gyeongjin Kang, Freeman Cheng, Botao Ye, <strong>Weijie Lyu</strong>, Ming-Hsuan Yang, Eunbyung Park
-              <br>
-              <em>Preprint</em>
-              <br>
-              <a href="https://gynjn.github.io/rethinking-asymmetry/">Project Page</a> /
-              <a href="https://arxiv.org/abs/2610.42092">arXiv</a> /
-              <a href="https://github.com/Gynjn/rethinking-asymmetry">GitHub</a>
-            </td>
-          </tr>
-          <!-- Rethinking Asymmetry -->
-          <!-- AudioLift -->
-          <tr data-tags="human video 3d" onmouseout="audiolift_stop()" onmouseover="audiolift_start()" bgcolor="#ffffd0">
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <div class="one">
-                <div class="two" id='audiolift_video'><video width=100% height=100% muted autoplay loop>
-                <source src="media/papers/audiolift.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-                </video></div>
-                <img id='audiolift_image' src='media/papers/audiolift.png' width="200">
-              </div>
-              <script type="text/javascript">
-                function audiolift_start() {
-                  document.getElementById('audiolift_video').style.opacity = "1";
-                }
-                function audiolift_stop() {
-                  document.getElementById('audiolift_video').style.opacity = "0";
-                }
-                audiolift_stop()
-              </script>
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
-              <a href="https://zhuoyuanjiang.github.io/audiolift-page/">
-                <papertitle>AudioLift: Audio-Driven Single Image to Full-Head Gaussian Avatar via Multi-view Video Generation</papertitle>
-              </a>
-              <br>Zhuoyuan Jiang, <strong>Weijie Lyu</strong>, Xiaoyuan Wang, Tiancheng Shen, Ming-Hsuan Yang
-              <br>
-              <em>Preprint</em>
-              <br>
-              <a href="https://zhuoyuanjiang.github.io/audiolift-page/">Project Page</a> /
-              <a href="https://arxiv.org/abs/2610.31747">arXiv</a> /
-              <a href="https://github.com/ZhuoyuanJiang/AudioLift">GitHub</a>
-            </td>
-          </tr>
-          <!-- AudioLift -->
           <!-- COMPASS -->
           <tr data-tags="human">
             <td style="padding:20px;width:25%;vertical-align:middle"><img src='media/papers/COMPASS.png' width="200"></td>
